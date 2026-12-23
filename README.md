@@ -6,9 +6,10 @@ HyperOS 3, global build) over adb, without root.
 > **Status: experimental. Use it at your own risk.** The package groups and the storage steps
 > were applied by hand to one tablet (HyperOS `OS3.0.308.0.WDNMIXM`, Android 16) on 2026-12-22,
 > and the tablet kept running normally through a restart. The script itself was written
-> afterwards from that session and is tested offline against a fake adb. It has not yet been
-> run against the tablet in its current form: an earlier run of its report found a bug (only
-> the first package of each group was handled), which is now fixed and covered by a test.
+> afterwards from that session and is tested offline against a fake adb. On 2026-12-24 its
+> report was run on that tablet and matched the hand-made changes package for package, and
+> `--animations off` / `--animations default` worked there. The removal, undo and storage
+> modes have not been run on a tablet by the script itself.
 
 This project is not affiliated with Xiaomi or Google.
 
